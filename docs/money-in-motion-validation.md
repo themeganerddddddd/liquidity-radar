@@ -1,30 +1,30 @@
 # Money in Motion validation report
 
-Generated: 2026-11-30T08:41:40.265Z
+Generated: 2026-12-01T02:34:22.321Z
 
 ## Outcome
 
-- 18,743 deduplicated transaction signals
-- 6,640 named people in the person-first view
-- 15,071 private-company events
-- 193 pre-close signals
-- 12,138 known or reported transaction values
-- 737 evidence-linked personal liquidity estimates
-- 737 high-confidence estimates
+- 18,770 deduplicated transaction signals
+- 6,651 named people in the person-first view
+- 15,087 private-company events
+- 210 pre-close signals
+- 12,149 known or reported transaction values
+- 743 evidence-linked personal liquidity estimates
+- 743 high-confidence estimates
 - 100.0% of supported estimates include SEC evidence
 
 - SEC remains 100.0% of supported estimates; the <50% target is not met because non-SEC sources do not yet provide enough transaction-value plus ownership evidence.
-- 737 supported estimates are available; the 2,000 target is not met and no lower-confidence or synthetic estimates were added.
+- 743 supported estimates are available; the 2,000 target is not met and no lower-confidence or synthetic estimates were added.
 
 ## Source business-value scorecard
 
 | Source | State | Accepted | Clusters | People | Ownership | Values | Estimates | Pre-close | Median lead days |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| SEC EDGAR transactions | LIVE | 1,490 | 1,486 | 1,483 | 737 | 1,485 | 737 | 49 | 0 |
+| SEC EDGAR transactions | LIVE | 1,501 | 1,497 | 1,494 | 743 | 1,496 | 743 | 50 | 0 |
 | HSR early-termination notices | LIVE | 100 | 100 | 0 | 0 | 0 | 0 | 100 | — |
 | GDELT transaction news | DEGRADED | 52 | 36 | 0 | 0 | 2 | 0 | 31 | 0 |
 | CMS change of ownership | LIVE | 7,294 | 4,271 | 2,149 | 691 | 0 | 0 | 0 | — |
-| FCC Universal Licensing System | LIVE | 1 | 1 | 0 | 0 | 0 | 0 | 1 | — |
+| FCC Universal Licensing System | LIVE | 22 | 17 | 0 | 0 | 0 | 0 | 17 | — |
 | USPTO patent assignments | DEGRADED | 2,500 | 2,186 | 2,067 | 2,186 | 0 | 0 | 0 | — |
 | FERC transaction dockets | IMPORT_ONLY | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
 | STB rail transaction dockets | LIVE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
