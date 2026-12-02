@@ -1,13 +1,13 @@
 # Money in Motion validation report
 
-Generated: 2026-12-01T22:50:39.206Z
+Generated: 2026-12-02T21:45:38.873Z
 
 ## Outcome
 
-- 18,762 deduplicated transaction signals
-- 6,654 named people in the person-first view
-- 15,079 private-company events
-- 200 pre-close signals
+- 14,485 deduplicated transaction signals
+- 4,505 named people in the person-first view
+- 10,802 private-company events
+- 194 pre-close signals
 - 12,151 known or reported transaction values
 - 743 evidence-linked personal liquidity estimates
 - 743 high-confidence estimates
@@ -23,8 +23,8 @@ Generated: 2026-12-01T22:50:39.206Z
 | SEC EDGAR transactions | LIVE | 1,501 | 1,497 | 1,494 | 743 | 1,496 | 743 | 50 | 0 |
 | HSR early-termination notices | LIVE | 100 | 100 | 0 | 0 | 0 | 0 | 100 | — |
 | GDELT transaction news | DEGRADED | 52 | 36 | 0 | 0 | 2 | 0 | 31 | 0 |
-| CMS change of ownership | LIVE | 7,294 | 4,271 | 2,149 | 691 | 0 | 0 | 0 | — |
-| FCC Universal Licensing System | LIVE | 22 | 17 | 0 | 0 | 0 | 0 | 17 | — |
+| CMS change of ownership | LIVE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
+| FCC Universal Licensing System | LIVE | 14 | 11 | 0 | 0 | 0 | 0 | 11 | — |
 | USPTO patent assignments | DEGRADED | 2,500 | 2,186 | 2,067 | 2,186 | 0 | 0 | 0 | — |
 | FERC transaction dockets | IMPORT_ONLY | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
 | STB rail transaction dockets | LIVE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
