@@ -1,14 +1,14 @@
 # Money in Motion validation report
 
-Generated: 2026-12-06T01:48:38.776Z
+Generated: 2026-12-06T13:42:34.107Z
 
 ## Outcome
 
-- 18,756 deduplicated transaction signals
-- 6,654 named people in the person-first view
-- 15,073 private-company events
+- 18,805 deduplicated transaction signals
+- 6,659 named people in the person-first view
+- 15,122 private-company events
 - 194 pre-close signals
-- 12,151 known or reported transaction values
+- 12,200 known or reported transaction values
 - 743 evidence-linked personal liquidity estimates
 - 743 high-confidence estimates
 - 100.0% of supported estimates include SEC evidence
@@ -30,13 +30,13 @@ Generated: 2026-12-06T01:48:38.776Z
 | STB rail transaction dockets | LIVE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
 | Bankruptcy asset-sale dockets | DEGRADED | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
 | DOJ and FTC transaction notices | LIVE | 13 | 13 | 0 | 0 | 0 | 0 | 13 | — |
-| Chicago Property transactions | LIVE | 11,205 | 10,653 | 945 | 0 | 10,653 | 0 | 0 | 0 |
+| Chicago Property transactions | LIVE | 11,254 | 10,702 | 950 | 0 | 10,702 | 0 | 0 | 0 |
 | Cook County parcel sales | LIVE | 10,180 | 0 | 0 | 0 | 0 | 0 | 0 | — |
-| Illinois PTAX-203 transfer declarations | LIVE | 13,388 | 0 | 0 | 0 | 0 | 0 | 0 | — |
-| Cook County and Chicago transfer forms | LIVE | 4,587 | 0 | 0 | 0 | 0 | 0 | 0 | — |
-| Cook County parcel situs addresses | LIVE | 11,873 | 0 | 0 | 0 | 0 | 0 | 0 | — |
+| Illinois PTAX-203 transfer declarations | LIVE | 13,452 | 0 | 0 | 0 | 0 | 0 | 0 | — |
+| Cook County and Chicago transfer forms | LIVE | 4,713 | 0 | 0 | 0 | 0 | 0 | 0 | — |
+| Cook County parcel situs addresses | LIVE | 11,993 | 0 | 0 | 0 | 0 | 0 | 0 | — |
 | Cook County commercial valuation | LIVE | 10,618 | 0 | 0 | 0 | 0 | 0 | 0 | — |
-| Cook County parcel geography | LIVE | 11,882 | 0 | 0 | 0 | 0 | 0 | 0 | — |
+| Cook County parcel geography | LIVE | 12,002 | 0 | 0 | 0 | 0 | 0 | 0 | — |
 | Chicago business licenses | LIVE | 25 | 0 | 0 | 0 | 0 | 0 | 0 | — |
 | Chicago business owners | LIVE | 25 | 0 | 0 | 0 | 0 | 0 | 0 | — |
 | Maryland business registry | IMPORT_ONLY | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
