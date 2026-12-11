@@ -1,13 +1,13 @@
 # Money in Motion validation report
 
-Generated: 2026-12-10T08:55:20.875Z
+Generated: 2026-12-11T06:01:36.669Z
 
 ## Outcome
 
-- 18,817 deduplicated transaction signals
+- 18,825 deduplicated transaction signals
 - 6,659 named people in the person-first view
-- 15,134 private-company events
-- 206 pre-close signals
+- 15,142 private-company events
+- 214 pre-close signals
 - 12,200 known or reported transaction values
 - 743 evidence-linked personal liquidity estimates
 - 743 high-confidence estimates
@@ -24,7 +24,7 @@ Generated: 2026-12-10T08:55:20.875Z
 | HSR early-termination notices | LIVE | 100 | 100 | 0 | 0 | 0 | 0 | 100 | — |
 | GDELT transaction news | DEGRADED | 52 | 36 | 0 | 0 | 2 | 0 | 31 | 0 |
 | CMS change of ownership | LIVE | 7,294 | 4,271 | 2,149 | 691 | 0 | 0 | 0 | — |
-| FCC Universal Licensing System | LIVE | 20 | 11 | 0 | 0 | 0 | 0 | 11 | — |
+| FCC Universal Licensing System | LIVE | 20 | 19 | 0 | 0 | 0 | 0 | 19 | — |
 | USPTO patent assignments | DEGRADED | 2,500 | 2,186 | 2,067 | 2,186 | 0 | 0 | 0 | — |
 | FERC transaction dockets | IMPORT_ONLY | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
 | STB rail transaction dockets | LIVE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
