@@ -1,6 +1,6 @@
 # Seller Intelligence completion report
 
-Generated: 2026-12-12T01:40:38.019Z
+Generated: 2026-12-12T19:50:36.112Z
 
 Seller Intelligence aggregates real Cook County, DuPage County, and Illinois property-transfer records by seller. Cross-county dispositions use the same seller identity key. Recorded consideration is not net cash received. A manager, president, executive, attorney, or registered agent does not establish ownership or personal proceeds.
 
@@ -38,22 +38,22 @@ The four-hour workflow incrementally refreshes the sources below, using persiste
 | --- | --- | --- | --- | --- |
 | SEC EDGAR transactions | LIVE | — | 2026-11-30T22:30:44.695Z | — |
 | HSR early-termination notices | LIVE | — | 2026-11-30T22:30:44.695Z | — |
-| GDELT transaction news | DEGRADED | 2026-08-24T17:26:20.748Z | 2026-11-30T08:41:40.786Z | GDELT CONNECT_TIMEOUT: fetch failed: ConnectTimeoutError: Connect Timeout Error (attempted address: api.gdeltproject.org:443, timeout: 10000ms) |
-| CMS change of ownership | LIVE | — | 2026-12-12T01:40:01.137Z | — |
-| FCC Universal Licensing System | LIVE | 2026-12-05 | 2026-12-12T01:40:01.137Z | — |
+| GDELT transaction news | DEGRADED | 2026-08-24T17:26:20.748Z | 2026-11-30T08:41:40.786Z | GDELT RATE_LIMITED: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/. For trend analysis, please see our daily newsletter briefings: https |
+| CMS change of ownership | LIVE | — | 2026-12-12T19:49:18.918Z | — |
+| FCC Universal Licensing System | LIVE | 2026-12-05 | 2026-12-12T19:49:18.918Z | — |
 | USPTO patent assignments | DEGRADED | 2026-10-12T05:07:33.000Z | 2026-11-24T03:00:50.255Z | USPTO_ODP_FILE_HTTP_429 |
-| STB rail transaction dockets | LIVE | 2026-12-12T01:40:01.137Z | 2026-12-12T01:40:01.137Z | — |
+| STB rail transaction dockets | LIVE | 2026-12-12T19:49:18.918Z | 2026-12-12T19:49:18.918Z | — |
 | Bankruptcy asset-sale dockets | DEGRADED | — | — | CourtListener search returned 405 |
-| DOJ and FTC transaction notices | LIVE | 2026-12-12 | 2026-12-12T01:40:01.137Z | — |
-| Chicago Property transactions | LIVE | 2026-12-04 | 2026-12-12T01:37:16.505Z | — |
-| Cook County parcel sales | LIVE | 2026-12-11T17:15:57.000Z | 2026-12-12T01:37:16.505Z | — |
-| Illinois PTAX-203 transfer declarations | LIVE | 2026-12-06T12:02:13.000Z | 2026-12-12T01:37:16.505Z | — |
-| Cook County and Chicago transfer forms | LIVE | 2026-12-06T12:00:46.000Z | 2026-12-12T01:37:16.505Z | — |
-| Cook County parcel situs addresses | LIVE | 2026-12-11T17:13:43.000Z | 2026-12-12T01:37:16.505Z | — |
-| Cook County commercial valuation | LIVE | 2025-12-30T00:08:33.000Z | 2026-12-12T01:37:16.505Z | — |
-| Cook County parcel geography | LIVE | 2026-12-11T21:38:57.000Z | 2026-12-12T01:37:16.505Z | — |
-| Chicago business licenses | LIVE | 2026-12-11T10:54:15.000Z | 2026-12-12T01:37:16.505Z | — |
-| Chicago business owners | LIVE | 2026-12-11T10:53:25.000Z | 2026-12-12T01:37:16.505Z | — |
+| DOJ and FTC transaction notices | LIVE | 2026-12-12 | 2026-12-12T19:49:18.918Z | — |
+| Chicago Property transactions | LIVE | 2026-12-04 | 2026-12-12T19:47:02.987Z | — |
+| Cook County parcel sales | LIVE | 2026-12-11T17:15:57.000Z | 2026-12-12T19:47:02.987Z | — |
+| Illinois PTAX-203 transfer declarations | LIVE | 2026-12-06T12:02:13.000Z | 2026-12-12T19:47:02.987Z | — |
+| Cook County and Chicago transfer forms | LIVE | 2026-12-06T12:00:46.000Z | 2026-12-12T19:47:02.987Z | — |
+| Cook County parcel situs addresses | LIVE | 2026-12-11T17:13:43.000Z | 2026-12-12T19:47:02.987Z | — |
+| Cook County commercial valuation | LIVE | 2025-12-30T00:08:33.000Z | 2026-12-12T19:47:02.987Z | — |
+| Cook County parcel geography | LIVE | 2026-12-11T21:38:57.000Z | 2026-12-12T19:47:02.987Z | — |
+| Chicago business licenses | LIVE | 2026-12-12T11:10:32.000Z | 2026-12-12T19:47:02.987Z | — |
+| Chicago business owners | LIVE | 2026-12-12T10:52:07.000Z | 2026-12-12T19:47:02.987Z | — |
 
 ## Manual/import sources pending
 
