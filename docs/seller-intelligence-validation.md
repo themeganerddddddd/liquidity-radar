@@ -1,6 +1,6 @@
 # Seller Intelligence completion report
 
-Generated: 2026-12-13T08:47:03.152Z
+Generated: 2026-12-14T03:55:28.971Z
 
 Seller Intelligence aggregates real Cook County, DuPage County, and Illinois property-transfer records by seller. Cross-county dispositions use the same seller identity key. Recorded consideration is not net cash received. A manager, president, executive, attorney, or registered agent does not establish ownership or personal proceeds.
 
@@ -8,25 +8,25 @@ Seller Intelligence aggregates real Cook County, DuPage County, and Illinois pro
 
 | Metric | Result |
 | --- | ---: |
-| Total seller entities | 11,871 |
-| Unresolved sellers | 9,276 |
-| Resolved seller entities | 2,595 |
-| Confirmed/reported owners | 2,597 |
+| Total seller entities | 11,920 |
+| Unresolved sellers | 9,321 |
+| Resolved seller entities | 2,599 |
+| Confirmed/reported owners | 2,601 |
 | Managers/officers found | 23 |
-| $5M+ unresolved | 2,679 |
-| $10M+ unresolved | 1,434 |
-| $25M+ unresolved | 596 |
+| $5M+ unresolved | 2,694 |
+| $10M+ unresolved | 1,440 |
+| $25M+ unresolved | 597 |
 | $50M+ unresolved | 275 |
-| $100M+ unresolved | 94 |
-| Multiple-disposition sellers | 1,163 |
-| Business exit candidates | 1,870 |
-| Possible Exit Activity | 3,433 |
+| $100M+ unresolved | 95 |
+| Multiple-disposition sellers | 1,167 |
+| Business exit candidates | 1,874 |
+| Possible Exit Activity | 3,440 |
 | Strong Exit Signals | 80 |
 | High Exit Convergence | 0 |
-| Recorded dispositions | $86.67B |
-| People in Motion additions | 1,070 |
+| Recorded dispositions | $86.98B |
+| People in Motion additions | 1,071 |
 | Cross-county sellers | 57 |
-| Cross-county recorded value | $1.51B |
+| Cross-county recorded value | $1.56B |
 
 No Strong or High Exit records are manufactured to satisfy counts.
 
@@ -39,21 +39,21 @@ The four-hour workflow incrementally refreshes the sources below, using persiste
 | SEC EDGAR transactions | LIVE | — | 2026-11-30T22:30:44.695Z | — |
 | HSR early-termination notices | LIVE | — | 2026-11-30T22:30:44.695Z | — |
 | GDELT transaction news | DEGRADED | 2026-08-24T17:26:20.748Z | 2026-11-30T08:41:40.786Z | GDELT RATE_LIMITED: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/. For trend analysis, please see our daily newsletter briefings: https |
-| CMS change of ownership | LIVE | — | 2026-12-13T08:46:01.919Z | — |
-| FCC Universal Licensing System | LIVE | 2026-12-13 | 2026-12-13T08:46:01.919Z | — |
+| CMS change of ownership | LIVE | — | 2026-12-14T03:54:03.443Z | — |
+| FCC Universal Licensing System | LIVE | 2026-12-07 | 2026-12-14T03:54:03.443Z | — |
 | USPTO patent assignments | DEGRADED | 2026-10-12T05:07:33.000Z | 2026-11-24T03:00:50.255Z | USPTO_ODP_FILE_HTTP_429 |
-| STB rail transaction dockets | LIVE | 2026-12-13T08:46:01.919Z | 2026-12-13T08:46:01.919Z | — |
+| STB rail transaction dockets | LIVE | 2026-12-14T03:54:03.443Z | 2026-12-14T03:54:03.443Z | — |
 | Bankruptcy asset-sale dockets | DEGRADED | — | — | CourtListener search returned 405 |
-| DOJ and FTC transaction notices | LIVE | 2026-12-13 | 2026-12-13T08:46:01.919Z | — |
-| Chicago Property transactions | LIVE | 2026-12-04 | 2026-12-13T08:42:34.574Z | — |
-| Cook County parcel sales | LIVE | 2026-12-11T17:15:57.000Z | 2026-12-13T08:42:34.574Z | — |
-| Illinois PTAX-203 transfer declarations | LIVE | 2026-12-06T12:02:13.000Z | 2026-12-13T08:42:34.574Z | — |
-| Cook County and Chicago transfer forms | LIVE | 2026-12-06T12:00:46.000Z | 2026-12-13T08:42:34.574Z | — |
-| Cook County parcel situs addresses | LIVE | 2026-12-11T17:13:43.000Z | 2026-12-13T08:42:34.574Z | — |
-| Cook County commercial valuation | LIVE | 2025-12-30T00:08:33.000Z | 2026-12-13T08:42:34.574Z | — |
-| Cook County parcel geography | LIVE | 2026-12-11T21:38:57.000Z | 2026-12-13T08:42:34.574Z | — |
-| Chicago business licenses | LIVE | 2026-12-12T11:10:32.000Z | 2026-12-13T08:42:34.574Z | — |
-| Chicago business owners | LIVE | 2026-12-12T10:52:07.000Z | 2026-12-13T08:42:34.574Z | — |
+| DOJ and FTC transaction notices | LIVE | 2026-12-14 | 2026-12-14T03:54:03.443Z | — |
+| Chicago Property transactions | LIVE | 2026-12-11 | 2026-12-14T03:50:52.375Z | — |
+| Cook County parcel sales | LIVE | 2026-12-11T17:15:57.000Z | 2026-12-14T03:50:52.375Z | — |
+| Illinois PTAX-203 transfer declarations | LIVE | 2026-12-13T12:04:20.000Z | 2026-12-14T03:50:52.375Z | — |
+| Cook County and Chicago transfer forms | LIVE | 2026-12-13T12:01:00.000Z | 2026-12-14T03:50:52.375Z | — |
+| Cook County parcel situs addresses | LIVE | 2026-12-11T17:13:43.000Z | 2026-12-14T03:50:52.375Z | — |
+| Cook County commercial valuation | LIVE | 2025-12-30T00:08:33.000Z | 2026-12-14T03:50:52.375Z | — |
+| Cook County parcel geography | LIVE | 2026-12-11T21:38:57.000Z | 2026-12-14T03:50:52.375Z | — |
+| Chicago business licenses | LIVE | 2026-12-12T11:10:32.000Z | 2026-12-14T03:50:52.375Z | — |
+| Chicago business owners | LIVE | 2026-12-13T10:53:39.000Z | 2026-12-14T03:50:52.375Z | — |
 
 ## Manual/import sources pending
 
