@@ -1,13 +1,13 @@
 # Money in Motion validation report
 
-Generated: 2026-12-16T21:14:48.640Z
+Generated: 2026-12-17T06:06:44.106Z
 
 ## Outcome
 
-- 18,865 deduplicated transaction signals
+- 18,859 deduplicated transaction signals
 - 6,660 named people in the person-first view
-- 15,182 private-company events
-- 207 pre-close signals
+- 15,176 private-company events
+- 200 pre-close signals
 - 12,247 known or reported transaction values
 - 743 evidence-linked personal liquidity estimates
 - 743 high-confidence estimates
@@ -24,12 +24,12 @@ Generated: 2026-12-16T21:14:48.640Z
 | HSR early-termination notices | LIVE | 100 | 100 | 0 | 0 | 0 | 0 | 100 | — |
 | GDELT transaction news | DEGRADED | 52 | 36 | 0 | 0 | 2 | 0 | 31 | 0 |
 | CMS change of ownership | LIVE | 7,294 | 4,271 | 2,149 | 691 | 0 | 0 | 0 | — |
-| FCC Universal Licensing System | LIVE | 13 | 13 | 0 | 0 | 0 | 0 | 13 | — |
+| FCC Universal Licensing System | LIVE | 21 | 17 | 0 | 0 | 0 | 0 | 17 | — |
 | USPTO patent assignments | DEGRADED | 2,500 | 2,186 | 2,067 | 2,186 | 0 | 0 | 0 | — |
 | FERC transaction dockets | IMPORT_ONLY | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
 | STB rail transaction dockets | LIVE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
 | Bankruptcy asset-sale dockets | DEGRADED | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
-| DOJ and FTC transaction notices | LIVE | 13 | 13 | 0 | 0 | 0 | 0 | 13 | — |
+| DOJ and FTC transaction notices | DEGRADED | 3 | 3 | 0 | 0 | 0 | 0 | 2 | 0 |
 | Chicago Property transactions | LIVE | 11,301 | 10,749 | 951 | 0 | 10,749 | 0 | 0 | 0 |
 | Cook County parcel sales | LIVE | 10,348 | 0 | 0 | 0 | 0 | 0 | 0 | — |
 | Illinois PTAX-203 transfer declarations | LIVE | 13,509 | 0 | 0 | 0 | 0 | 0 | 0 | — |

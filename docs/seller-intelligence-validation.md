@@ -1,6 +1,6 @@
 # Seller Intelligence completion report
 
-Generated: 2026-12-16T21:15:40.476Z
+Generated: 2026-12-17T06:08:00.974Z
 
 Seller Intelligence aggregates real Cook County, DuPage County, and Illinois property-transfer records by seller. Cross-county dispositions use the same seller identity key. Recorded consideration is not net cash received. A manager, president, executive, attorney, or registered agent does not establish ownership or personal proceeds.
 
@@ -38,22 +38,22 @@ The four-hour workflow incrementally refreshes the sources below, using persiste
 | --- | --- | --- | --- | --- |
 | SEC EDGAR transactions | LIVE | — | 2026-11-30T22:30:44.695Z | — |
 | HSR early-termination notices | LIVE | — | 2026-11-30T22:30:44.695Z | — |
-| GDELT transaction news | DEGRADED | 2026-08-24T17:26:20.748Z | 2026-11-30T08:41:40.786Z | GDELT RATE_LIMITED: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/. For trend analysis, please see our daily newsletter briefings: https |
-| CMS change of ownership | LIVE | — | 2026-12-16T21:14:48.640Z | — |
-| FCC Universal Licensing System | LIVE | 2026-12-09 | 2026-12-16T21:14:48.640Z | — |
+| GDELT transaction news | DEGRADED | 2026-08-25T05:26:20.748Z | 2026-12-17T06:06:44.686Z | GDELT CONNECT_TIMEOUT: fetch failed: ConnectTimeoutError: Connect Timeout Error (attempted address: api.gdeltproject.org:443, timeout: 10000ms) |
+| CMS change of ownership | LIVE | — | 2026-12-17T06:06:44.106Z | — |
+| FCC Universal Licensing System | LIVE | 2026-12-10 | 2026-12-17T06:06:44.106Z | — |
 | USPTO patent assignments | DEGRADED | 2026-10-12T05:07:33.000Z | 2026-11-24T03:00:50.255Z | USPTO_ODP_FILE_HTTP_429 |
-| STB rail transaction dockets | LIVE | 2026-12-16T21:14:48.640Z | 2026-12-16T21:14:48.640Z | — |
+| STB rail transaction dockets | LIVE | 2026-12-17T06:06:44.106Z | 2026-12-17T06:06:44.106Z | — |
 | Bankruptcy asset-sale dockets | DEGRADED | — | — | CourtListener search returned 401 |
-| DOJ and FTC transaction notices | LIVE | 2026-12-16 | 2026-12-16T21:14:48.640Z | — |
-| Chicago Property transactions | LIVE | 2026-12-11 | 2026-12-16T21:12:35.523Z | — |
-| Cook County parcel sales | LIVE | 2026-12-15T14:30:20.000Z | 2026-12-16T21:12:35.523Z | — |
-| Illinois PTAX-203 transfer declarations | LIVE | 2026-12-13T12:04:20.000Z | 2026-12-16T21:12:35.523Z | — |
-| Cook County and Chicago transfer forms | LIVE | 2026-12-13T12:01:00.000Z | 2026-12-16T21:12:35.523Z | — |
-| Cook County parcel situs addresses | LIVE | 2026-12-15T14:27:06.000Z | 2026-12-16T21:12:35.523Z | — |
-| Cook County commercial valuation | LIVE | 2025-12-30T00:08:33.000Z | 2026-12-16T21:12:35.523Z | — |
-| Cook County parcel geography | LIVE | 2026-12-11T21:38:57.000Z | 2026-12-16T21:12:35.523Z | — |
-| Chicago business licenses | LIVE | 2026-12-16T10:54:34.000Z | 2026-12-16T21:12:35.523Z | — |
-| Chicago business owners | LIVE | 2026-12-16T10:47:38.000Z | 2026-12-16T21:12:35.523Z | — |
+| DOJ and FTC transaction notices | DEGRADED | 2026-12-17 | 2026-12-17T06:06:44.106Z | U.S. Department of Justice Antitrust Division: HTTP_403 |
+| Chicago Property transactions | LIVE | 2026-12-11 | 2026-12-17T06:03:58.917Z | — |
+| Cook County parcel sales | LIVE | 2026-12-15T14:30:20.000Z | 2026-12-17T06:03:58.917Z | — |
+| Illinois PTAX-203 transfer declarations | LIVE | 2026-12-13T12:04:20.000Z | 2026-12-17T06:03:58.917Z | — |
+| Cook County and Chicago transfer forms | LIVE | 2026-12-13T12:01:00.000Z | 2026-12-17T06:03:58.917Z | — |
+| Cook County parcel situs addresses | LIVE | 2026-12-15T14:27:06.000Z | 2026-12-17T06:03:58.917Z | — |
+| Cook County commercial valuation | LIVE | 2025-12-30T00:08:33.000Z | 2026-12-17T06:03:58.917Z | — |
+| Cook County parcel geography | LIVE | 2026-12-11T21:38:57.000Z | 2026-12-17T06:03:58.917Z | — |
+| Chicago business licenses | LIVE | 2026-12-16T10:54:34.000Z | 2026-12-17T06:03:58.917Z | — |
+| Chicago business owners | LIVE | 2026-12-16T10:47:38.000Z | 2026-12-17T06:03:58.917Z | — |
 
 ## Manual/import sources pending
 
