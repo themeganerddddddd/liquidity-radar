@@ -1,14 +1,14 @@
 # Money in Motion validation report
 
-Generated: 2026-12-20T05:19:26.663Z
+Generated: 2026-12-20T14:40:28.245Z
 
 ## Outcome
 
-- 18,843 deduplicated transaction signals
-- 6,660 named people in the person-first view
-- 15,160 private-company events
-- 184 pre-close signals
-- 12,247 known or reported transaction values
+- 18,901 deduplicated transaction signals
+- 6,669 named people in the person-first view
+- 15,218 private-company events
+- 194 pre-close signals
+- 12,295 known or reported transaction values
 - 743 evidence-linked personal liquidity estimates
 - 743 high-confidence estimates
 - 100.0% of supported estimates include SEC evidence
@@ -29,14 +29,14 @@ Generated: 2026-12-20T05:19:26.663Z
 | FERC transaction dockets | IMPORT_ONLY | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
 | STB rail transaction dockets | LIVE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
 | Bankruptcy asset-sale dockets | DEGRADED | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
-| DOJ and FTC transaction notices | DEGRADED | 4 | 4 | 0 | 0 | 0 | 0 | 3 | 0 |
-| Chicago Property transactions | LIVE | 11,301 | 10,749 | 951 | 0 | 10,749 | 0 | 0 | 0 |
+| DOJ and FTC transaction notices | LIVE | 14 | 14 | 0 | 0 | 0 | 0 | 13 | 0 |
+| Chicago Property transactions | LIVE | 11,349 | 10,797 | 960 | 0 | 10,797 | 0 | 0 | 0 |
 | Cook County parcel sales | LIVE | 10,348 | 0 | 0 | 0 | 0 | 0 | 0 | — |
-| Illinois PTAX-203 transfer declarations | LIVE | 13,509 | 0 | 0 | 0 | 0 | 0 | 0 | — |
-| Cook County and Chicago transfer forms | LIVE | 4,819 | 0 | 0 | 0 | 0 | 0 | 0 | — |
-| Cook County parcel situs addresses | LIVE | 12,838 | 0 | 0 | 0 | 0 | 0 | 0 | — |
+| Illinois PTAX-203 transfer declarations | LIVE | 13,577 | 0 | 0 | 0 | 0 | 0 | 0 | — |
+| Cook County and Chicago transfer forms | LIVE | 4,948 | 0 | 0 | 0 | 0 | 0 | 0 | — |
+| Cook County parcel situs addresses | LIVE | 12,957 | 0 | 0 | 0 | 0 | 0 | 0 | — |
 | Cook County commercial valuation | LIVE | 10,618 | 0 | 0 | 0 | 0 | 0 | 0 | — |
-| Cook County parcel geography | LIVE | 12,847 | 0 | 0 | 0 | 0 | 0 | 0 | — |
+| Cook County parcel geography | LIVE | 12,966 | 0 | 0 | 0 | 0 | 0 | 0 | — |
 | Chicago business licenses | LIVE | 25 | 0 | 0 | 0 | 0 | 0 | 0 | — |
 | Chicago business owners | LIVE | 25 | 0 | 0 | 0 | 0 | 0 | 0 | — |
 | Maryland business registry | IMPORT_ONLY | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
