@@ -1,13 +1,13 @@
 # Money in Motion validation report
 
-Generated: 2026-12-21T05:55:31.726Z
+Generated: 2026-12-21T18:03:27.459Z
 
 ## Outcome
 
-- 18,901 deduplicated transaction signals
+- 18,900 deduplicated transaction signals
 - 6,669 named people in the person-first view
-- 15,218 private-company events
-- 194 pre-close signals
+- 15,217 private-company events
+- 193 pre-close signals
 - 12,295 known or reported transaction values
 - 743 evidence-linked personal liquidity estimates
 - 743 high-confidence estimates
@@ -29,7 +29,7 @@ Generated: 2026-12-21T05:55:31.726Z
 | FERC transaction dockets | IMPORT_ONLY | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
 | STB rail transaction dockets | LIVE | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
 | Bankruptcy asset-sale dockets | DEGRADED | 0 | 0 | 0 | 0 | 0 | 0 | 0 | — |
-| DOJ and FTC transaction notices | LIVE | 14 | 14 | 0 | 0 | 0 | 0 | 13 | 0 |
+| DOJ and FTC transaction notices | LIVE | 13 | 13 | 0 | 0 | 0 | 0 | 12 | 0 |
 | Chicago Property transactions | LIVE | 11,349 | 10,797 | 960 | 0 | 10,797 | 0 | 0 | 0 |
 | Cook County parcel sales | LIVE | 10,348 | 0 | 0 | 0 | 0 | 0 | 0 | — |
 | Illinois PTAX-203 transfer declarations | LIVE | 13,577 | 0 | 0 | 0 | 0 | 0 | 0 | — |
