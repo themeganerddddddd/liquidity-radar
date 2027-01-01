@@ -1,6 +1,6 @@
 # Seller Intelligence completion report
 
-Generated: 2027-01-01T12:59:57.449Z
+Generated: 2027-01-01T22:22:59.510Z
 
 Seller Intelligence aggregates real Cook County, DuPage County, and Illinois property-transfer records by seller. Cross-county dispositions use the same seller identity key. Recorded consideration is not net cash received. A manager, president, executive, attorney, or registered agent does not establish ownership or personal proceeds.
 
@@ -38,22 +38,22 @@ The four-hour workflow incrementally refreshes the sources below, using persiste
 | --- | --- | --- | --- | --- |
 | SEC EDGAR transactions | LIVE | — | 2026-11-30T22:30:44.695Z | — |
 | HSR early-termination notices | LIVE | — | 2026-11-30T22:30:44.695Z | — |
-| GDELT transaction news | DEGRADED | 2026-08-26T17:26:20.748Z | 2026-12-30T06:48:21.852Z | GDELT RATE_LIMITED: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/. For trend analysis, please see our daily newsletter briefings: https |
-| CMS change of ownership | LIVE | — | 2027-01-01T12:58:57.992Z | — |
-| FCC Universal Licensing System | LIVE | 2027-01-01 | 2027-01-01T12:58:57.992Z | — |
+| GDELT transaction news | DEGRADED | 2026-08-26T17:26:20.748Z | 2027-01-01T22:21:54.457Z | GDELT RATE_LIMITED: Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to our ngrams dataset: https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/. For trend analysis, please see our daily newsletter briefings: https |
+| CMS change of ownership | LIVE | — | 2027-01-01T22:21:53.985Z | — |
+| FCC Universal Licensing System | LIVE | 2027-01-01 | 2027-01-01T22:21:53.985Z | — |
 | USPTO patent assignments | DEGRADED | 2026-10-12T05:07:33.000Z | 2026-11-24T03:00:50.255Z | USPTO_ODP_FILE_HTTP_429 |
-| STB rail transaction dockets | LIVE | 2027-01-01T12:58:57.992Z | 2027-01-01T12:58:57.992Z | — |
+| STB rail transaction dockets | LIVE | 2027-01-01T22:21:53.985Z | 2027-01-01T22:21:53.985Z | — |
 | Bankruptcy asset-sale dockets | DEGRADED | — | — | CourtListener search returned 401 |
-| DOJ and FTC transaction notices | LIVE | 2027-01-01 | 2027-01-01T12:58:57.992Z | — |
-| Chicago Property transactions | LIVE | 2026-12-24 | 2027-01-01T12:56:22.523Z | — |
-| Cook County parcel sales | LIVE | 2027-01-01T12:31:15.000Z | 2027-01-01T12:56:22.523Z | — |
-| Illinois PTAX-203 transfer declarations | LIVE | 2026-12-27T12:01:10.000Z | 2027-01-01T12:56:22.523Z | — |
-| Cook County and Chicago transfer forms | LIVE | 2026-12-27T12:00:30.000Z | 2027-01-01T12:56:22.523Z | — |
-| Cook County parcel situs addresses | LIVE | 2027-01-01T12:29:40.000Z | 2027-01-01T12:56:22.523Z | — |
-| Cook County commercial valuation | LIVE | 2025-12-30T00:08:33.000Z | 2027-01-01T12:56:22.523Z | — |
-| Cook County parcel geography | LIVE | 2026-12-17T21:32:36.000Z | 2027-01-01T12:56:22.523Z | — |
-| Chicago business licenses | LIVE | 2027-01-01T11:01:41.000Z | 2027-01-01T12:56:22.523Z | — |
-| Chicago business owners | LIVE | 2027-01-01T10:48:13.000Z | 2027-01-01T12:56:22.523Z | — |
+| DOJ and FTC transaction notices | LIVE | 2027-01-01 | 2027-01-01T22:21:53.985Z | — |
+| Chicago Property transactions | LIVE | 2026-12-24 | 2027-01-01T22:19:46.663Z | — |
+| Cook County parcel sales | LIVE | 2027-01-01T12:31:15.000Z | 2027-01-01T22:19:46.663Z | — |
+| Illinois PTAX-203 transfer declarations | LIVE | 2026-12-27T12:01:10.000Z | 2027-01-01T22:19:46.663Z | — |
+| Cook County and Chicago transfer forms | LIVE | 2026-12-27T12:00:30.000Z | 2027-01-01T22:19:46.663Z | — |
+| Cook County parcel situs addresses | LIVE | 2027-01-01T12:29:40.000Z | 2027-01-01T22:19:46.663Z | — |
+| Cook County commercial valuation | LIVE | 2025-12-30T00:08:33.000Z | 2027-01-01T22:19:46.663Z | — |
+| Cook County parcel geography | LIVE | 2027-01-01T15:23:51.000Z | 2027-01-01T22:19:46.663Z | — |
+| Chicago business licenses | LIVE | 2027-01-01T11:01:41.000Z | 2027-01-01T22:19:46.663Z | — |
+| Chicago business owners | LIVE | 2027-01-01T10:48:13.000Z | 2027-01-01T22:19:46.663Z | — |
 
 ## Manual/import sources pending
 
